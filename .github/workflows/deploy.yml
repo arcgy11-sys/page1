@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - master
+      - feature/scaffold-angular-tailwind-gh-pages-15037868919379722797
 
 permissions:
   contents: write
